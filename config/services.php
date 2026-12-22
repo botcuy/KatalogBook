@@ -35,4 +35,13 @@ return [
         ],
     ],
 
+    'open_library' => [
+        'base_url' => env('OPEN_LIBRARY_BASE_URL', 'https://openlibrary.org'),
+        'timeout' => (int) env('OPEN_LIBRARY_TIMEOUT', 15),
+        'connect_timeout' => (int) env('OPEN_LIBRARY_CONNECT_TIMEOUT', 5),
+        'retry_times' => (int) env('OPEN_LIBRARY_RETRY_TIMES', 3),
+        'retry_sleep_ms' => (int) env('OPEN_LIBRARY_RETRY_SLEEP_MS', 1000),
+        'user_agent' => env('OPEN_LIBRARY_USER_AGENT', 'KatalogBook/1.0 (Academic Integration Project)'),
+    ],
+
 ];
